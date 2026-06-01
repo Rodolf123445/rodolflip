@@ -12,7 +12,7 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
-  // Nitro Vercel preset: produces .vercel/output (Build Output API) for rodolflip.com
+  // Lovable defaults output to dist/; override dir + paths for Vercel Build Output API.
   nitro: {
     preset: "vercel",
     output: {

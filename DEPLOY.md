@@ -113,11 +113,20 @@ Configurar en cada proveedor la URL pública del backend, por ejemplo:
 
 ### Build en Vercel
 
-- **Build Command:** `npm run build`
-- **Output Directory:** `.vercel/output` (generado por Nitro preset `vercel`)
-- **Install Command:** `npm ci`
+Configura el proyecto en **Settings → General → Build & Development Settings**:
 
-El repo incluye `vercel.json` y `vite.config.ts` con `nitro: { preset: 'vercel', ... }`.
+| Campo | Valor |
+|-------|--------|
+| **Framework Preset** | Other |
+| **Root Directory** | *(vacío — raíz del repo, donde está el `package.json` del frontend)* |
+| **Build Command** | `npm run build` |
+| **Install Command** | `npm ci` |
+| **Output Directory** | *(vacío — no uses `dist`, `dist/client` ni `.vercel/output`)* |
+| **Production Branch** | `master` |
+
+El build genera `.vercel/output/` con `config.json`, `functions/__server.func/` y `static/`. Vercel detecta la **Build Output API** automáticamente; si defines *Output Directory*, el deploy se trata como sitio estático y `/` devuelve **404: NOT_FOUND** (no hay `index.html` en la raíz).
+
+`vercel.json` solo define install/build. `vite.config.ts` usa `nitro: { preset: 'vercel' }`.
 
 ### Dominio
 
