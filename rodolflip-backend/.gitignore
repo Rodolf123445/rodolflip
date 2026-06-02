@@ -96,6 +96,8 @@ logs
 results
 node_modules
 .node_history
+node_modules/.cache
+.npm
 
 ############################
 # Package managers
