@@ -1,0 +1,52 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_stats",
+  "info": {
+    "singularName": "site-stat",
+    "pluralName": "site-stats",
+    "displayName": "Site Stat",
+    "description": "Global site counters"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "totalUpgrades": {
+      "type": "integer",
+      "default": 0,
+      "min": 0
+    },
+    "manualOnlineUsers": {
+      "type": "integer",
+      "default": 0,
+      "min": 0
+    },
+    "manualTotalUpgrades": {
+      "type": "integer",
+      "default": 0,
+      "min": 0
+    },
+    "useRealOnline": {
+      "type": "boolean",
+      "default": true
+    },
+    "useManualOnline": {
+      "type": "boolean",
+      "default": false
+    },
+    "useRealUpgrades": {
+      "type": "boolean",
+      "default": true
+    },
+    "useManualUpgrades": {
+      "type": "boolean",
+      "default": false
+    },
+    "upgradeMarginPercent": {
+      "type": "decimal",
+      "default": 5,
+      "min": 0,
+      "max": 50
+    }
+  }
+}

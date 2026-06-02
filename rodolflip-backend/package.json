@@ -1,0 +1,47 @@
+{
+  "name": "rodolflip-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Strapi application",
+  "scripts": {
+    "build": "strapi build",
+    "console": "strapi console",
+    "deploy": "strapi deploy",
+    "dev": "strapi develop",
+    "develop": "strapi develop",
+    "sync:steam": "npx tsc -p tsconfig.json && node ./dist/src/scripts/sync-steam.js",
+    "start": "strapi start",
+    "strapi": "strapi",
+    "upgrade": "npx @strapi/upgrade latest",
+    "upgrade:dry": "npx @strapi/upgrade latest --dry"
+  },
+  "dependencies": {
+    "@strapi/plugin-cloud": "5.47.0",
+    "@strapi/plugin-users-permissions": "5.47.0",
+    "@strapi/strapi": "5.47.0",
+    "better-sqlite3": "12.8.0",
+    "jsonwebtoken": "^9.0.3",
+    "mercadopago": "^3.0.0",
+    "openid": "^2.0.16",
+    "pg": "^8.21.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "stripe": "^22.2.0",
+    "styled-components": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=20.0.0 <=24.x.x",
+    "npm": ">=6.0.0"
+  },
+  "strapi": {
+    "uuid": "5903e2fe-7b09-4683-9d96-66d1860fad2e",
+    "installId": "59379b6cd11a3ad78708a24948dfbb41c34afe967abbf71ed906f0b0587de39a"
+  }
+}

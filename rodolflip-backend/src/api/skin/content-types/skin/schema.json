@@ -1,0 +1,49 @@
+{
+  "kind": "collectionType",
+  "collectionName": "skins",
+  "info": {
+    "singularName": "skin",
+    "pluralName": "skins",
+    "displayName": "Skin",
+    "description": "CS2 skin catalog with pricing and metadata"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "marketHashName": {
+      "type": "string"
+    },
+    "imageUrl": {
+      "type": "text"
+    },
+    "priceUsd": {
+      "type": "decimal"
+    },
+    "priceArs": {
+      "type": "decimal"
+    },
+    "rarity": {
+      "type": "string"
+    },
+    "weaponType": {
+      "type": "string"
+    },
+    "exterior": {
+      "type": "string"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    },
+    "source": {
+      "type": "string"
+    },
+    "lastPriceUpdate": {
+      "type": "datetime"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "kind": "collectionType",
+  "collectionName": "users_steam",
+  "info": {
+    "singularName": "user",
+    "pluralName": "users",
+    "displayName": "User",
+    "description": "Steam authenticated users"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "steamId": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "username": {
+      "type": "string",
+      "required": true
+    },
+    "avatar": {
+      "type": "text"
+    },
+    "profileUrl": {
+      "type": "text"
+    },
+    "balance": {
+      "type": "decimal",
+      "default": 0
+    },
+    "role": {
+      "type": "enumeration",
+      "enum": [
+        "user",
+        "moderator",
+        "admin",
+        "super_admin"
+      ],
+      "default": "user"
+    },
+    "isBanned": {
+      "type": "boolean",
+      "default": false
+    },
+    "isPageUser": {
+      "type": "boolean",
+      "default": false
+    },
+    "lastLogin": {
+      "type": "datetime"
+    }
+  }
+}

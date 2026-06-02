@@ -1,0 +1,104 @@
+{
+  "kind": "collectionType",
+  "collectionName": "upgrade_records",
+  "info": {
+    "singularName": "upgrade-record",
+    "pluralName": "upgrade-records",
+    "displayName": "Upgrade Record",
+    "description": "History of user upgrade attempts"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "userId": {
+      "type": "integer",
+      "required": true
+    },
+    "inventoryItemId": {
+      "type": "integer"
+    },
+    "balanceUsed": {
+      "type": "decimal",
+      "default": 0
+    },
+    "fromValue": {
+      "type": "decimal",
+      "required": true
+    },
+    "targetSkinId": {
+      "type": "string",
+      "required": true
+    },
+    "targetSkinName": {
+      "type": "string",
+      "required": true
+    },
+    "targetSkinWeapon": {
+      "type": "string",
+      "required": true
+    },
+    "targetSkinImageUrl": {
+      "type": "text",
+      "required": true
+    },
+    "targetSkinPriceUsd": {
+      "type": "decimal",
+      "required": true
+    },
+    "targetSkinRarity": {
+      "type": "string",
+      "required": true
+    },
+    "targetSkinMarketHashName": {
+      "type": "string"
+    },
+    "fromSkinId": {
+      "type": "string"
+    },
+    "fromSkinName": {
+      "type": "string"
+    },
+    "fromSkinWeapon": {
+      "type": "string"
+    },
+    "fromSkinImageUrl": {
+      "type": "text"
+    },
+    "fromSkinPriceUsd": {
+      "type": "decimal"
+    },
+    "fromSkinRarity": {
+      "type": "string"
+    },
+    "chanceBase": {
+      "type": "decimal"
+    },
+    "siteMarginPercent": {
+      "type": "decimal"
+    },
+    "chance": {
+      "type": "decimal",
+      "required": true
+    },
+    "rollValue": {
+      "type": "decimal"
+    },
+    "serverSeedHash": {
+      "type": "string"
+    },
+    "serverSeed": {
+      "type": "string"
+    },
+    "clientSeed": {
+      "type": "string"
+    },
+    "nonce": {
+      "type": "string"
+    },
+    "success": {
+      "type": "boolean",
+      "required": true
+    }
+  }
+}

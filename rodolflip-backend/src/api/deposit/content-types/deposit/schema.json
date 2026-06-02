@@ -1,0 +1,80 @@
+{
+  "kind": "collectionType",
+  "collectionName": "deposits",
+  "info": {
+    "singularName": "deposit",
+    "pluralName": "deposits",
+    "displayName": "Deposit",
+    "description": "User payment deposits (card, Mercado Pago, crypto)"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "userId": {
+      "type": "integer",
+      "required": true
+    },
+    "amount": {
+      "type": "decimal",
+      "required": true
+    },
+    "bonusAmount": {
+      "type": "decimal",
+      "default": 0
+    },
+    "totalCredited": {
+      "type": "decimal",
+      "required": true
+    },
+    "currency": {
+      "type": "string",
+      "default": "USD",
+      "required": true
+    },
+    "methodId": {
+      "type": "string",
+      "required": true
+    },
+    "provider": {
+      "type": "enumeration",
+      "enum": ["stripe", "mercadopago", "nowpayments"],
+      "required": true
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["pending", "paid", "cancelled", "failed"],
+      "default": "pending",
+      "required": true
+    },
+    "externalId": {
+      "type": "string"
+    },
+    "idempotencyKey": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "checkoutUrl": {
+      "type": "text"
+    },
+    "payAddress": {
+      "type": "text"
+    },
+    "payAmount": {
+      "type": "decimal"
+    },
+    "payCurrency": {
+      "type": "string"
+    },
+    "providerMetadata": {
+      "type": "json"
+    },
+    "failureReason": {
+      "type": "text"
+    },
+    "creditedAt": {
+      "type": "datetime"
+    }
+  }
+}

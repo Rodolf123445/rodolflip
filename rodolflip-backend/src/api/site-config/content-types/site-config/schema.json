@@ -1,0 +1,34 @@
+{
+  "kind": "singleType",
+  "collectionName": "site_configs",
+  "info": {
+    "singularName": "site-config",
+    "pluralName": "site-configs",
+    "displayName": "Site Config",
+    "description": "General site configuration"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "siteName": {
+      "type": "string",
+      "default": "Rodolflip"
+    },
+    "logoUrl": {
+      "type": "text"
+    },
+    "steamLoginEnabled": {
+      "type": "boolean",
+      "default": true
+    },
+    "paymentMethods": {
+      "type": "json",
+      "default": []
+    },
+    "generalSettings": {
+      "type": "json",
+      "default": {}
+    }
+  }
+}

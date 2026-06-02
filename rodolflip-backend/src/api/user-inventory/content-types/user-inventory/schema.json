@@ -1,0 +1,59 @@
+{
+  "kind": "collectionType",
+  "collectionName": "user_inventories",
+  "info": {
+    "singularName": "user-inventory",
+    "pluralName": "user-inventories",
+    "displayName": "User Inventory",
+    "description": "Skins owned by Steam users"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "userId": {
+      "type": "integer",
+      "required": true
+    },
+    "skinId": {
+      "type": "string",
+      "required": true
+    },
+    "skinName": {
+      "type": "string",
+      "required": true
+    },
+    "skinWeapon": {
+      "type": "string",
+      "required": true
+    },
+    "skinImageUrl": {
+      "type": "text",
+      "required": true
+    },
+    "skinPriceUsd": {
+      "type": "decimal",
+      "required": true
+    },
+    "skinRarity": {
+      "type": "string",
+      "required": true
+    },
+    "skinMarketHashName": {
+      "type": "string"
+    },
+    "acquiredAt": {
+      "type": "datetime"
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["active", "sold", "lost", "upgraded"],
+      "default": "active",
+      "required": true
+    },
+    "itemType": {
+      "type": "string",
+      "default": "skin"
+    }
+  }
+}

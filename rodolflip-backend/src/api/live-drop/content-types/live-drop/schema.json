@@ -1,0 +1,58 @@
+            {
+  "kind": "collectionType",
+  "collectionName": "live_drops",
+  "info": {
+    "singularName": "live-drop",
+    "pluralName": "live-drops",
+    "displayName": "Live Drop",
+    "description": "Successful upgrades shown in the Live Drops feed"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "username": {
+      "type": "string",
+      "required": true
+    },
+    "avatar": {
+      "type": "text"
+    },
+    "skinId": {
+      "type": "string",
+      "required": true
+    },
+    "skinName": {
+      "type": "string",
+      "required": true
+    },
+    "skinWeapon": {
+      "type": "string",
+      "required": true
+    },
+    "skinImageUrl": {
+      "type": "text",
+      "required": true
+    },
+    "skinPriceUsd": {
+      "type": "decimal",
+      "required": true
+    },
+    "skinRarity": {
+      "type": "string",
+      "required": true
+    },
+    "skinMarketHashName": {
+      "type": "string"
+    },
+    "multiplier": {
+      "type": "integer",
+      "default": 1,
+      "min": 1
+    },
+    "isFeatured": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}
